@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.demo-v2/
+dist/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite*-wal
+*.sqlite*-shm
+.DS_Store
